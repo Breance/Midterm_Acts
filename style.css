@@ -1,0 +1,297 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+h2{
+    margin: 0;
+    padding: 0;
+}
+.Header{
+    
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 5px
+}
+.Logo{
+ border-radius: 50%;
+  width:70px; 
+  height: 70px;
+  border: solid black;
+
+}
+.navigation{
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.navigation ul{
+    list-style-type:none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+.navigation a{
+    color:white;
+    text-decoration: none;
+    padding: 15px;
+    display:block;
+    text-align: center;
+}
+.navigation a:hover{
+    color: tan;
+}
+
+.navigation li{
+    display: flex;
+}
+h3 {
+    margin:1%;
+    font-size:35px;
+}
+p{  
+    margin: 0;
+    font-size: 16px;
+    
+}
+.main image {
+       display: flex;
+       justify-content: center;
+       gap: 25px;
+       padding: 18px;
+}
+.main{
+    text-align: center;
+}
+.Myphoto{
+height: 110px;
+width: 110px;
+border-radius:50%;
+border:solid black;
+margin-top:1%;
+}
+
+.main button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.main button:hover{
+    color: tan;
+}
+
+.footermain{
+    background-color:beige;
+    text-align: center;
+    padding: 25px;
+    margin-top: 95px;
+    border-top: 1px solid #999;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+--- About ---
+.Header{
+    
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 5px
+}
+
+
+
+h3 {
+    margin-top: 5px;
+    font-size:35px;
+}
+.About p{  
+    margin-left:70px;
+    margin-right:70px;
+    font-size: 16px;
+    text-align:justify;
+    margin-bottom: 0.6;
+}
+.About image {
+       display: flex;
+       justify-content: center;
+       gap: 25px;
+       padding: 18px;
+}
+.About{
+    text-align: center;
+}
+.Myphoto{
+height: 90px;
+width: 90px;
+border-radius:50%;
+border:solid black;
+margin-top:1%;
+}
+
+.About button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 2px 0;
+    padding: 0%;
+}
+
+
+.Gallery{
+    text-align: center;
+    padding: 0;
+    overflow-x: hidden;
+    
+}
+.Galleryh3 {
+    margin-top:10px;
+    font-size:20px;
+}
+.Gallerygrid{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap:10%;
+    width: 60%;
+    max-width: 700px;
+    margin: 25px;
+    padding: 10px; 
+    margin-left: 15%;
+}
+.Gallerygrid p {
+    font-weight: bold;
+}
+.photo-item{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    align-items: center;
+     justify-content: center;
+}
+.Gallerygrid img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+
+}
+
+.contact h3{
+    font-size: 40px;
+    text-align: center;
+}
+
+.contact p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.contact .container {
+    width: 80%;
+    margin: 50px auto;
+}
+
+.contact .box {
+    background-color:beige;
+    display: flex;
+}
+
+.contact .left-box {
+    flex-basis: 60%;
+    padding: 40px 60px;
+}
+
+.contact .right-box {
+    flex-basis: 40%;
+    padding: 40px;
+    background-color: black;
+    color: white;
+}
+
+.contact .input-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.contact .input-row .input-group {
+    flex-basis: 45%;
+}
+
+.contact input{
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    padding-bottom: 5px;
+}
+
+.contact textarea {
+    width: 100%;
+    border: 1px solid #ccc;
+    outline: none;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.contact label {
+    margin-bottom: 6px;
+    display: block;
+}
+
+.contact button {
+    background: black;
+    color: white;
+    width: 150px;
+    border: none;
+    outline: none;
+    height: 35px;
+    border-radius: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    color: tan;
+}
+
+.contact .left-box h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+.contact .right-box h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+.contact .right-box tr td:first-child{
+    padding-right: 20px;
+}
+
+.contact .right-box tr td{
+    padding-top: 20px;
+}
